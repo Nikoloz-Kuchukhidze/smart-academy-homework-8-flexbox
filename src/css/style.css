@@ -1,0 +1,178 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Noto Sans Georgian", Arial, sans-serif;
+  color: #0b0b3d;
+  background: #ffffff;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+/* ---------- Header ---------- */
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 48px;
+  background: #2431f5;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo-img {
+  height: 44px;
+  width: auto;
+  display: block;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 48px;
+}
+
+.nav-list {
+  display: flex;
+  align-items: center;
+  gap: 36px;
+}
+
+.nav-link {
+  display: inline-block;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 500;
+  opacity: 0.85;
+  padding-bottom: 6px;
+  border-bottom: 2px solid transparent;
+}
+
+.nav-link:hover {
+  opacity: 1;
+}
+
+.nav-link.active {
+  opacity: 1;
+  border-bottom-color: #ffffff;
+}
+
+.btn-contact {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 32px;
+  border-radius: 6px;
+  background: #ffffff;
+  color: #0b0b3d;
+  font-size: 15px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+/* ---------- Services ---------- */
+
+.services {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 64px 48px 80px;
+}
+
+.services-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 40px;
+}
+
+.services-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #0b0b3d;
+}
+
+.dots {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #c7c9f5;
+}
+
+.dot.active {
+  background: #2431f5;
+}
+
+.services-track {
+  position: relative;
+}
+
+.services-list {
+  display: flex;
+  gap: 32px;
+}
+
+.service-card {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 0;
+  min-width: 220px;
+}
+
+.service-thumb {
+  width: 64px;
+  height: 64px;
+  border-radius: 4px;
+  background: #eceefa;
+  margin-bottom: 24px;
+}
+
+.service-thumb--accent {
+  background: #2431f5;
+}
+
+.service-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #0b0b3d;
+  margin-bottom: 14px;
+}
+
+.service-text {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #8992a3;
+}
+
+.service-card--peek {
+  opacity: 0.5;
+}
+
+.services-fade {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 160px;
+  background: linear-gradient(to right, rgba(255, 255, 255, 0), #ffffff 85%);
+  pointer-events: none;
+}
